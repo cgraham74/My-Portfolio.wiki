@@ -16,7 +16,9 @@ Created a Git Repository and made my first push.
 
 ![image](https://user-images.githubusercontent.com/18030411/219758498-04593c39-0c30-4fbf-84ff-44732c87f1d3.png)
 
+
 ***
+### Blog Component
 Created a reusable BlogPostCard component that will be used to display individual posts.
 
 ![BlogPostCard](https://user-images.githubusercontent.com/18030411/219907431-4d5e122a-305b-4b79-a5a3-1897ff221ad5.png)
